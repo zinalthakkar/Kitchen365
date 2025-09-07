@@ -1,0 +1,342 @@
+{
+  "products": [
+    {
+      "id": "KN365-001",
+      "name": "Premium Kitchen Knife Set",
+      "price": 129.99,
+      "originalPrice": 159.99,
+      "discount": 19,
+      "category": "Cutlery",
+      "description": "Professional-grade knife set featuring high-carbon stainless steel blades with ergonomic handles. Perfect for both home cooks and professional chefs.",
+      "rating": 4.8,
+      "reviewCount": 234,
+      "tags": ["New"],
+      "sku": "KN365-001",
+      "inStock": true,
+      "stockQuantity": 25,
+      "images": [
+        {
+          "id": "img-1",
+          "url": "https://images.unsplash.com/photo-1583394838336-acd977736f90?w=800&h=600&fit=crop",
+          "alt": "Premium Kitchen Knife Set - Main View",
+          "isMain": true
+        },
+        {
+          "id": "img-2",
+          "url": "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=800&h=600&fit=crop",
+          "alt": "Premium Kitchen Knife Set - Side View",
+          "isMain": false
+        },
+        {
+          "id": "img-3",
+          "url": "https://images.unsplash.com/photo-1583394838336-acd977736f90?w=800&h=600&fit=crop&q=80",
+          "alt": "Premium Kitchen Knife Set - Detail View",
+          "isMain": false
+        },
+        {
+          "id": "img-4",
+          "url": "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=800&h=600&fit=crop&q=80",
+          "alt": "Premium Kitchen Knife Set - Packaging",
+          "isMain": false
+        },
+        {
+          "id": "img-5",
+          "url": "https://images.unsplash.com/photo-1583394838336-acd977736f90?w=800&h=600&fit=crop&q=80&auto=format",
+          "alt": "Premium Kitchen Knife Set - In Use",
+          "isMain": false
+        }
+      ],
+      "createdAt": "2024-01-15T10:30:00Z",
+      "updatedAt": "2024-01-15T10:30:00Z"
+    },
+    {
+      "id": "SC365-002",
+      "name": "Stainless Steel Cookware",
+      "price": 89.99,
+      "originalPrice": 120.00,
+      "discount": 25,
+      "category": "Cookware",
+      "description": "High-quality stainless steel cookware set with non-stick coating. Includes pots and pans of various sizes for all your cooking needs.",
+      "rating": 4.6,
+      "reviewCount": 189,
+      "tags": ["Sale"],
+      "sku": "SC365-002",
+      "inStock": true,
+      "stockQuantity": 18,
+      "images": [
+        {
+          "id": "img-6",
+          "url": "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=800&h=600&fit=crop",
+          "alt": "Stainless Steel Cookware - Main Set",
+          "isMain": true
+        },
+        {
+          "id": "img-7",
+          "url": "https://images.unsplash.com/photo-1583394838336-acd977736f90?w=800&h=600&fit=crop",
+          "alt": "Stainless Steel Cookware - Individual Pieces",
+          "isMain": false
+        },
+        {
+          "id": "img-8",
+          "url": "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=800&h=600&fit=crop&q=80",
+          "alt": "Stainless Steel Cookware - In Kitchen",
+          "isMain": false
+        },
+        {
+          "id": "img-9",
+          "url": "https://images.unsplash.com/photo-1583394838336-acd977736f90?w=800&h=600&fit=crop&q=80",
+          "alt": "Stainless Steel Cookware - Close Up",
+          "isMain": false
+        },
+        {
+          "id": "img-10",
+          "url": "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=800&h=600&fit=crop&q=80&auto=format",
+          "alt": "Stainless Steel Cookware - Storage",
+          "isMain": false
+        }
+      ],
+      "createdAt": "2024-01-14T14:20:00Z",
+      "updatedAt": "2024-01-14T14:20:00Z"
+    },
+    {
+      "id": "DS365-003",
+      "name": "Digital Kitchen Scale",
+      "price": 39.99,
+      "originalPrice": 49.99,
+      "discount": 20,
+      "category": "Kitchen Tools",
+      "description": "Precise digital kitchen scale with LCD display. Perfect for measuring ingredients with accuracy up to 0.1g. Features multiple units and tare function.",
+      "rating": 4.7,
+      "reviewCount": 156,
+      "tags": [],
+      "sku": "DS365-003",
+      "inStock": true,
+      "stockQuantity": 42,
+      "images": [
+        {
+          "id": "img-11",
+          "url": "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=800&h=600&fit=crop",
+          "alt": "Digital Kitchen Scale - Main View",
+          "isMain": true
+        },
+        {
+          "id": "img-12",
+          "url": "https://images.unsplash.com/photo-1583394838336-acd977736f90?w=800&h=600&fit=crop",
+          "alt": "Digital Kitchen Scale - Display",
+          "isMain": false
+        },
+        {
+          "id": "img-13",
+          "url": "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=800&h=600&fit=crop&q=80",
+          "alt": "Digital Kitchen Scale - In Use",
+          "isMain": false
+        },
+        {
+          "id": "img-14",
+          "url": "https://images.unsplash.com/photo-1583394838336-acd977736f90?w=800&h=600&fit=crop&q=80",
+          "alt": "Digital Kitchen Scale - Side View",
+          "isMain": false
+        },
+        {
+          "id": "img-15",
+          "url": "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=800&h=600&fit=crop&q=80&auto=format",
+          "alt": "Digital Kitchen Scale - Packaging",
+          "isMain": false
+        }
+      ],
+      "createdAt": "2024-01-13T09:15:00Z",
+      "updatedAt": "2024-01-13T09:15:00Z"
+    },
+    {
+      "id": "EM365-004",
+      "name": "Electric Mixer",
+      "price": 159.99,
+      "originalPrice": 199.99,
+      "discount": 20,
+      "category": "Appliances",
+      "description": "Professional stand mixer with multiple attachments. Perfect for baking, mixing, and kneading. Features multiple speed settings and durable construction.",
+      "rating": 4.9,
+      "reviewCount": 298,
+      "tags": [],
+      "sku": "EM365-004",
+      "inStock": true,
+      "stockQuantity": 12,
+      "images": [
+        {
+          "id": "img-16",
+          "url": "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=800&h=600&fit=crop",
+          "alt": "Electric Mixer - Main View",
+          "isMain": true
+        },
+        {
+          "id": "img-17",
+          "url": "https://images.unsplash.com/photo-1583394838336-acd977736f90?w=800&h=600&fit=crop",
+          "alt": "Electric Mixer - With Attachments",
+          "isMain": false
+        },
+        {
+          "id": "img-18",
+          "url": "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=800&h=600&fit=crop&q=80",
+          "alt": "Electric Mixer - In Action",
+          "isMain": false
+        },
+        {
+          "id": "img-19",
+          "url": "https://images.unsplash.com/photo-1583394838336-acd977736f90?w=800&h=600&fit=crop&q=80",
+          "alt": "Electric Mixer - Control Panel",
+          "isMain": false
+        },
+        {
+          "id": "img-20",
+          "url": "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=800&h=600&fit=crop&q=80&auto=format",
+          "alt": "Electric Mixer - Side Profile",
+          "isMain": false
+        }
+      ],
+      "createdAt": "2024-01-12T16:45:00Z",
+      "updatedAt": "2024-01-12T16:45:00Z"
+    },
+    {
+      "id": "BC365-005",
+      "name": "Bamboo Cutting Board",
+      "price": 24.99,
+      "originalPrice": 34.99,
+      "discount": 29,
+      "category": "Kitchen Tools",
+      "description": "Eco-friendly bamboo cutting board with natural antimicrobial properties. Durable, easy to clean, and gentle on knife blades.",
+      "rating": 4.5,
+      "reviewCount": 127,
+      "tags": ["Eco"],
+      "sku": "BC365-005",
+      "inStock": true,
+      "stockQuantity": 35,
+      "images": [
+        {
+          "id": "img-21",
+          "url": "https://images.unsplash.com/photo-1583394838336-acd977736f90?w=800&h=600&fit=crop",
+          "alt": "Bamboo Cutting Board - Main View",
+          "isMain": true
+        },
+        {
+          "id": "img-22",
+          "url": "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=800&h=600&fit=crop",
+          "alt": "Bamboo Cutting Board - In Use",
+          "isMain": false
+        },
+        {
+          "id": "img-23",
+          "url": "https://images.unsplash.com/photo-1583394838336-acd977736f90?w=800&h=600&fit=crop&q=80",
+          "alt": "Bamboo Cutting Board - Texture Detail",
+          "isMain": false
+        },
+        {
+          "id": "img-24",
+          "url": "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=800&h=600&fit=crop&q=80",
+          "alt": "Bamboo Cutting Board - Side View",
+          "isMain": false
+        },
+        {
+          "id": "img-25",
+          "url": "https://images.unsplash.com/photo-1583394838336-acd977736f90?w=800&h=600&fit=crop&q=80&auto=format",
+          "alt": "Bamboo Cutting Board - Storage",
+          "isMain": false
+        }
+      ],
+      "createdAt": "2024-01-11T11:30:00Z",
+      "updatedAt": "2024-01-11T11:30:00Z"
+    },
+    {
+      "id": "CM365-006",
+      "name": "Coffee Maker",
+      "price": 199.99,
+      "originalPrice": 249.99,
+      "discount": 20,
+      "category": "Appliances",
+      "description": "Programmable drip coffee maker with digital display and timer. Features auto-shutoff, keep-warm function, and large capacity carafe.",
+      "rating": 4.4,
+      "reviewCount": 203,
+      "tags": [],
+      "sku": "CM365-006",
+      "inStock": true,
+      "stockQuantity": 8,
+      "images": [
+        {
+          "id": "img-26",
+          "url": "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=800&h=600&fit=crop",
+          "alt": "Coffee Maker - Main View",
+          "isMain": true
+        },
+        {
+          "id": "img-27",
+          "url": "https://images.unsplash.com/photo-1583394838336-acd977736f90?w=800&h=600&fit=crop",
+          "alt": "Coffee Maker - Control Panel",
+          "isMain": false
+        },
+        {
+          "id": "img-28",
+          "url": "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=800&h=600&fit=crop&q=80",
+          "alt": "Coffee Maker - Brewing",
+          "isMain": false
+        },
+        {
+          "id": "img-29",
+          "url": "https://images.unsplash.com/photo-1583394838336-acd977736f90?w=800&h=600&fit=crop&q=80",
+          "alt": "Coffee Maker - Carafe Detail",
+          "isMain": false
+        },
+        {
+          "id": "img-30",
+          "url": "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=800&h=600&fit=crop&q=80&auto=format",
+          "alt": "Coffee Maker - Side Profile",
+          "isMain": false
+        }
+      ],
+      "createdAt": "2024-01-10T13:20:00Z",
+      "updatedAt": "2024-01-10T13:20:00Z"
+    }
+  ],
+  "categories": [
+    {
+      "id": "cutlery",
+      "name": "Cutlery",
+      "description": "Professional knives and cutting tools"
+    },
+    {
+      "id": "cookware",
+      "name": "Cookware",
+      "description": "Pots, pans, and cooking vessels"
+    },
+    {
+      "id": "kitchen-tools",
+      "name": "Kitchen Tools",
+      "description": "Essential kitchen utensils and tools"
+    },
+    {
+      "id": "appliances",
+      "name": "Appliances",
+      "description": "Electric kitchen appliances"
+    }
+  ],
+  "tags": [
+    {
+      "id": "new",
+      "name": "New",
+      "color": "#22c55e"
+    },
+    {
+      "id": "sale",
+      "name": "Sale",
+      "color": "#ef4444"
+    },
+    {
+      "id": "eco",
+      "name": "Eco",
+      "color": "#16a34a"
+    }
+  ],
+  "metadata": {
+    "totalProducts": 6,
+    "lastUpdated": "2024-01-15T10:30:00Z",
+    "version": "1.0.0"
+  }
+}
